@@ -1,4 +1,4 @@
-# Roadmap
+# Skeleton app
 - [x] Figure out how to deploy a simple AWS configuration that allows us to connect through VPN to the VPC
 - [ ] Setup a dev environment, establish connection between frontend and backend
 - [ ] Setup CI/CD for the frontend and [backend](https://github.com/cristeandrei/e-commerce-shop-backend) of the [shop](https://github.com/cristeandrei/e-commerce-shop-frontend)
